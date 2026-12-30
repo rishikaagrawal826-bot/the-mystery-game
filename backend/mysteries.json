@@ -1,0 +1,423 @@
+
+[
+  {
+    "id": 1,
+    "situation": "The boss arrived wearing one shoe",
+    "truth": "A puppy ran off with the other",
+    "secret_word": "puppy",
+    "evidence": "Tiny teeth marks were found"
+  },
+  {
+    "id": 2,
+    "situation": "A pillow is in the office fridge",
+    "truth": "A cooling prank for a sleepy friend",
+    "secret_word": "prank",
+    "evidence": "A phone camera was set up nearby"
+  },
+  {
+    "id": 3,
+    "situation": "All the chairs are in one room",
+    "truth": "Practice for a flash mob",
+    "secret_word": "dance",
+    "evidence": "Music was heard at lunch"
+  },
+  {
+    "id": 4,
+    "situation": "The manager is whispering to a plant",
+    "truth": "Rehearsing a speech",
+    "secret_word": "speech",
+    "evidence": "Cue cards were in the pot"
+  },
+  {
+    "id": 5,
+    "situation": "Someone wore sunglasses all day",
+    "truth": "Hiding a bad eyebrow trim",
+    "secret_word": "eyebrow",
+    "evidence": "A salon bill was dated yesterday"
+  },
+  {
+    "id": 6,
+    "situation": "The printer printed 100 cat photos",
+    "truth": "Making missing cat posters",
+    "secret_word": "missing",
+    "evidence": "There was a phone number on the desk"
+  },
+  {
+    "id": 7,
+    "situation": "The intern came in wearing a suit",
+    "truth": "Going to a cousin's wedding afterwards",
+    "secret_word": "wedding",
+    "evidence": "A gift box was under the desk"
+  },
+  {
+    "id": 8,
+    "situation": "Everyone's mugs have vanished",
+    "truth": "A surprise gift of name-printed mugs",
+    "secret_word": "gift",
+    "evidence": "A courier delivered a heavy box"
+  },
+  {
+    "id": 9,
+    "situation": "A man is sleeping under a desk",
+    "truth": "He stayed overnight to fix the server",
+    "secret_word": "server",
+    "evidence": "The website was down last night"
+  },
+  {
+    "id": 10,
+    "situation": "The meeting room is full of balloons",
+    "truth": "A promotion celebration",
+    "secret_word": "promotion",
+    "evidence": "HR printed a new name badge"
+  },
+  {
+    "id": 11,
+    "situation": "The HR lady is carrying a ladder",
+    "truth": "Rescuing a stuck bird",
+    "secret_word": "bird",
+    "evidence": "A feather was on the window"
+  },
+  {
+    "id": 12,
+    "situation": "The office clock is 20 minutes ahead",
+    "truth": "A latecomer changed it to leave early",
+    "secret_word": "early",
+    "evidence": "He has movie tickets"
+  },
+  {
+    "id": 13,
+    "situation": "Someone's lunchbox returns full of notes",
+    "truth": "Thank-you messages for sharing food",
+    "secret_word": "thanks",
+    "evidence": "The box held 20 ladoos on Monday"
+  },
+  {
+    "id": 14,
+    "situation": "The canteen ran out of spoons",
+    "truth": "They were used for a music performance",
+    "secret_word": "music",
+    "evidence": "Tapping was heard upstairs"
+  },
+  {
+    "id": 15,
+    "situation": "A man ordered 30 samosas alone",
+    "truth": "He lost a cricket bet",
+    "secret_word": "bet",
+    "evidence": "He was sad after yesterday's match"
+  },
+  {
+    "id": 16,
+    "situation": "The fridge has a box marked Do not open",
+    "truth": "It holds a science experiment",
+    "secret_word": "experiment",
+    "evidence": "His child has a school fair"
+  },
+  {
+    "id": 17,
+    "situation": "A woman is smelling every tiffin box",
+    "truth": "Looking for her swapped lunch",
+    "secret_word": "swapped",
+    "evidence": "Her box has someone else's pickle"
+  },
+  {
+    "id": 18,
+    "situation": "The coffee machine is wearing a tie",
+    "truth": "A farewell for the old machine",
+    "secret_word": "farewell",
+    "evidence": "A new machine arrives today"
+  },
+  {
+    "id": 19,
+    "situation": "The team is eating cake silently",
+    "truth": "The baker is watching",
+    "secret_word": "baker",
+    "evidence": "A colleague keeps asking, How is it?"
+  },
+  {
+    "id": 20,
+    "situation": "Someone hid all the biscuits",
+    "truth": "Saving them for surprise visitors",
+    "secret_word": "guests",
+    "evidence": "Chairs were added at reception"
+  },
+  {
+    "id": 21,
+    "situation": "A roommate is ironing at 3 am",
+    "truth": "An online interview abroad",
+    "secret_word": "interview",
+    "evidence": "His laptop shows a foreign clock"
+  },
+  {
+    "id": 22,
+    "situation": "One slipper is hanging from a fan",
+    "truth": "A failed attempt to catch a lizard",
+    "secret_word": "lizard",
+    "evidence": "A broom lies on the floor"
+  },
+  {
+    "id": 23,
+    "situation": "Every mirror is covered",
+    "truth": "Painting work starts today",
+    "secret_word": "paint",
+    "evidence": "There are buckets by the door"
+  },
+  {
+    "id": 24,
+    "situation": "A boy is washing everyone's clothes",
+    "truth": "He lost a game of cards",
+    "secret_word": "cards",
+    "evidence": "A score sheet shows his name last"
+  },
+  {
+    "id": 25,
+    "situation": "The neighbour is digging at midnight",
+    "truth": "Planting a birthday tree",
+    "secret_word": "tree",
+    "evidence": "A sapling receipt was found"
+  },
+  {
+    "id": 26,
+    "situation": "Twenty alarms rang in one room",
+    "truth": "He must catch a dawn flight",
+    "secret_word": "flight",
+    "evidence": "A packed suitcase is ready"
+  },
+  {
+    "id": 27,
+    "situation": "A girl is talking to the microwave",
+    "truth": "Filming a comedy video",
+    "secret_word": "video",
+    "evidence": "A tripod is behind the door"
+  },
+  {
+    "id": 28,
+    "situation": "The sofa is on the terrace",
+    "truth": "Setting up a movie night",
+    "secret_word": "movie",
+    "evidence": "A projector was borrowed"
+  },
+  {
+    "id": 29,
+    "situation": "Dad hid the TV remote in rice",
+    "truth": "It fell into water",
+    "secret_word": "water",
+    "evidence": "The sofa cushion is wet"
+  },
+  {
+    "id": 30,
+    "situation": "A roommate is wearing five shirts",
+    "truth": "Avoiding extra baggage fees",
+    "secret_word": "baggage",
+    "evidence": "A weighing scale is out"
+  },
+  {
+    "id": 31,
+    "situation": "A man boarded a bus with a chair",
+    "truth": "Taking it for repair",
+    "secret_word": "repair",
+    "evidence": "One leg is taped"
+  },
+  {
+    "id": 32,
+    "situation": "A bride is riding a scooter",
+    "truth": "Her car broke down",
+    "secret_word": "breakdown",
+    "evidence": "A mechanic was called"
+  },
+  {
+    "id": 33,
+    "situation": "Someone is carrying an umbrella on a sunny day",
+    "truth": "It's a prop for a play",
+    "secret_word": "play",
+    "evidence": "A script is in his bag"
+  },
+  {
+    "id": 34,
+    "situation": "A car is full of marigolds",
+    "truth": "A temple function",
+    "secret_word": "temple",
+    "evidence": "Sweets were ordered for 6 am"
+  },
+  {
+    "id": 35,
+    "situation": "A man is running behind a goat",
+    "truth": "The goat ate his certificate",
+    "secret_word": "certificate",
+    "evidence": "Half a gold seal was found"
+  },
+  {
+    "id": 36,
+    "situation": "Tourists are all looking at a wall",
+    "truth": "A film actor's shoot is behind it",
+    "secret_word": "shoot",
+    "evidence": "A camera crane is visible"
+  },
+  {
+    "id": 37,
+    "situation": "A passenger bought all the window seats",
+    "truth": "A surprise proposal on the train",
+    "secret_word": "ring",
+    "evidence": "A small box is in his pocket"
+  },
+  {
+    "id": 38,
+    "situation": "A cyclist is balancing a giant teddy",
+    "truth": "An apology to his sister",
+    "secret_word": "sorry",
+    "evidence": "He broke her headphones"
+  },
+  {
+    "id": 39,
+    "situation": "A woman is waving at a drone",
+    "truth": "Her brother is filming her",
+    "secret_word": "brother",
+    "evidence": "He has the controller"
+  },
+  {
+    "id": 40,
+    "situation": "A man is photographing every pothole",
+    "truth": "Preparing a complaint",
+    "secret_word": "complaint",
+    "evidence": "A letter to the council was found"
+  },
+  {
+    "id": 41,
+    "situation": "The professor is wearing a cape",
+    "truth": "Teaching through a superhero skit",
+    "secret_word": "hero",
+    "evidence": "The lecture is on leadership"
+  },
+  {
+    "id": 42,
+    "situation": "The whole class arrived early",
+    "truth": "A rumour of free pizza",
+    "secret_word": "pizza",
+    "evidence": "A delivery number is on the board"
+  },
+  {
+    "id": 43,
+    "situation": "A student brought a pressure cooker",
+    "truth": "Demonstrating steam pressure",
+    "secret_word": "steam",
+    "evidence": "Today's lab is physics"
+  },
+  {
+    "id": 44,
+    "situation": "The library is full of laughter",
+    "truth": "The librarian's joke contest",
+    "secret_word": "joke",
+    "evidence": "A tiny trophy is on the desk"
+  },
+  {
+    "id": 45,
+    "situation": "Someone is sticking notes on every door",
+    "truth": "A treasure hunt",
+    "secret_word": "treasure",
+    "evidence": "Each note has a number"
+  },
+  {
+    "id": 46,
+    "situation": "The principal is standing on one leg",
+    "truth": "Accepting a fitness challenge",
+    "secret_word": "challenge",
+    "evidence": "Students are timing him"
+  },
+  {
+    "id": 47,
+    "situation": "A topper submitted a blank page",
+    "truth": "He used invisible ink",
+    "secret_word": "ink",
+    "evidence": "The page smells of lemon"
+  },
+  {
+    "id": 48,
+    "situation": "A student is selling one sock",
+    "truth": "Raising money for charity",
+    "secret_word": "charity",
+    "evidence": "A donation jar is nearby"
+  },
+  {
+    "id": 49,
+    "situation": "A parrot is saying your manager's password",
+    "truth": "It sits beside him on work calls",
+    "secret_word": "CALLS",
+    "evidence": "Green feathers were on his laptop"
+  },
+  {
+    "id": 50,
+    "situation": "A cow is standing in the parking lot",
+    "truth": "It followed a vegetable delivery",
+    "secret_word": "vegetables",
+    "evidence": "Cabbage leaves lead to the gate"
+  },
+  {
+    "id": 51,
+    "situation": "The lift plays wedding songs",
+    "truth": "A DJ is testing his set",
+    "secret_word": "DJ",
+    "evidence": "Speakers were carried upstairs"
+  },
+  {
+    "id": 52,
+    "situation": "Someone posted a fan's photo as Employee of the Month",
+    "truth": "It saved the team in a heatwave",
+    "secret_word": "heat",
+    "evidence": "The AC broke last week"
+  },
+  {
+    "id": 53,
+    "situation": "A man is hugging a vending machine",
+    "truth": "It returned his lost lucky coin",
+    "secret_word": "coin",
+    "evidence": "He has an exam today"
+  },
+  {
+    "id": 54,
+    "situation": "All the computers show a potato",
+    "truth": "A dare among the IT team",
+    "secret_word": "dare",
+    "evidence": "A chat says, You won't do it"
+  },
+  {
+    "id": 55,
+    "situation": "The guard is wearing a crown",
+    "truth": "Children made him king for a day",
+    "secret_word": "children",
+    "evidence": "It's family visit day"
+  },
+  {
+    "id": 56,
+    "situation": "A woman is apologising to a robot vacuum",
+    "truth": "She stepped on it during a live demo",
+    "secret_word": "demo",
+    "evidence": "Clients are in the next room"
+  },
+  {
+    "id": 57,
+    "situation": "A suitcase at reception is ticking",
+    "truth": "It contains a gift clock",
+    "secret_word": "clock",
+    "evidence": "A retirement card is attached"
+  },
+  {
+    "id": 58,
+    "situation": "The CEO is selling lemonade",
+    "truth": "A lost team challenge",
+    "secret_word": "LOST",
+    "evidence": "The sales team is celebrating"
+  },
+  {
+    "id": 59,
+    "situation": "A ghost costume is hanging in accounts",
+    "truth": "Ready for the costume contest",
+    "secret_word": "CONTEST",
+    "evidence": "A poster mentions prizes"
+  },
+  {
+    "id": 60,
+    "situation": "Someone is measuring the boss's cabin",
+    "truth": "Planning a surprise mini garden",
+    "secret_word": "garden",
+    "evidence": "Plant pots arrived at the gate"
+  }
+]

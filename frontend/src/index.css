@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+@source './';
+@source '../index.html';
+
+@theme {
+  --color-ink: #07080b;
+  --color-coal: #111318;
+  --color-smoke: #1a1c22;
+  --color-line: #2a2c33;
+  --color-bone: #ece6d8;
+  --color-ash: #9a958a;
+  --color-gold: #c9a45c;
+  --color-gold-bright: #e4c584;
+  --color-blood: #c25445;
+
+  --font-display: 'Cinzel', 'Times New Roman', serif;
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-glow: 0 0 0 1px rgb(201 164 92 / 0.45), 0 0 32px -4px rgb(201 164 92 / 0.35);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-ink font-sans text-bone antialiased;
+  }
+
+  ::selection {
+    background: rgb(201 164 92 / 0.35);
+    color: var(--color-bone);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+}
+
+@utility text-gold-gradient {
+  background: linear-gradient(180deg, var(--color-gold-bright) 0%, var(--color-gold) 55%, #8f6f34 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
