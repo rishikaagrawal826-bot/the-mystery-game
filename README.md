@@ -1,13 +1,37 @@
-# The Mystery Game
+# 🕵️ The Mystery Game
 
-A React + Vite frontend and FastAPI backend in one repository.
+A multiplayer social deduction game where players investigate clues, analyze suspicious behavior, and work together to uncover the truth.
 
-## Project structure
+## 🎮 About the Game
 
-- `frontend/` — React/Vite application
-- `backend/` — FastAPI application and mystery data
+The Mystery Game is designed for up to 10 players. Each player receives a hidden role, and players must use clues and strategic voting to identify the person who holds the truth.
 
-## Run locally
+## ✨ Features
+
+- Multiplayer gameplay supporting up to 10 players.
+- Three hidden roles: Holder, Helper, and Investigators.
+- Secret word-based clue mechanism.
+- Anonymous clue submissions.
+- Multiple rounds of investigation and voting.
+- Shortlisting and final voting to identify the Holder.
+- Host-controlled game sessions.
+
+## 🛠️ Tech Stack
+
+**Frontend:** React.js, Vite, JavaScript, CSS
+
+**Backend:** Python, FastAPI, REST APIs
+
+## 📁 Project Structure
+
+- `frontend/` — React and Vite application.
+- `backend/` — FastAPI application and mystery data.
+
+## 🚀 Run Locally
+
+### Prerequisites
+- Python
+- Node.js and npm
 
 ### Backend (Windows PowerShell)
 
@@ -30,13 +54,14 @@ copy .env.example .env
 npm run dev
 ```
 
-If your package manager uses pnpm, you can instead run `pnpm install` and `pnpm dev`.
+Open the local URL displayed in your terminal.
 
-The local frontend API URL is configured in `frontend/.env` using `VITE_API_BASE_URL`.
-For a deployed frontend, set that variable to the public HTTPS URL of the deployed backend.
-
-## Notes
+## 📝 Notes
 
 - Do not commit `.env` files or virtual environments.
 - The backend loads `mysteries.json` relative to `main.py`.
-- The backend currently uses in-memory room storage; rooms are lost when the server restarts.
+- Room data is currently stored in memory and is lost when the backend restarts.
+
+## 👩‍💻 Author
+
+GitHub: [rishikaagrawal826-bot](https://github.com/rishikaagrawal826-bot)
